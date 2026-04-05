@@ -13,7 +13,7 @@ const userSchema = new mongoose.Schema({
     },
     password : {
         type : String,
-        
+        required : true
     },
     bio : {
         type : String,
@@ -27,6 +27,6 @@ const userSchema = new mongoose.Schema({
 
 })
 
-const model = mongoose.model("user",userSchema)
+const userModel = mongoose.model("user",userSchema)
 
-module.exports = model
+module.exports = userModel
